@@ -1,3 +1,5 @@
+# 【必读必读必读】本项目的定位
+https://github.com/wukongdaily/AutoBuildImmortalWrt/discussions/649
 # 方法步骤
 ***
 ### 1、fork我的项目
